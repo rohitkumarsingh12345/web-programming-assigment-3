@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+  
+}
+
+nav{
+   background: #e9f2f9;
+    display: flex
+;
+    padding: 20px 18px;
+    justify-content: space-between;
+    height: 2.5rem;
+    border-radius: 0 0px 25px 25px;
+
+}
+
+.logoImg{
+    height: 3rem;
+    width: 3rem;
+}
+
+.link{
+    display: flex;
+    width: 60%;
+    justify-content: space-around;
+    height: 100%;
+    align-items: center;
+
+}
+
+.link>li{
+    list-style: none;
+
+}
+
+.link>li>a{
+    color: #006dbe;
+    text-decoration: none;
+    font-size: 21px;
+    font-weight: 500;
+
+}
+.link>li>a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+.hero{
+height: 100%;
+width: 100%;
+top: 0;
+left: 0;
+position: absolute;
+display: flex;
+justify-content: center;
+align-items: center;
+background:url("./images/hero.jpeg") ,linear-gradient(109.8deg, rgba(0, 0, 0, 0.274) -5.2%, rgba(0, 0, 0, 0.44) -5.2%, rgb(0, 0, 0) 103.3%);
+background-size: cover;
+background-repeat: no-repeat;
+z-index: -1;
+}
+
+.hero>h1{
+    color: #78bcff;
+    font-size: 4rem;
+    width: 60%;
+    text-align: center;
+    text-shadow: 4px 4px 4px #000000b0;
+}

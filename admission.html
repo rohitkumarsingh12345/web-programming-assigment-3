@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admissionstyle.css">
+    <title>NITW</title>
+</head>
+<body>
+    <header >
+        <nav>
+            <div class="logo">
+                <a href="index.html"><img class="logoImg" src="./images/logo.png" alt="nitwLogo"></a>
+            </div>
+
+            <!-- link -->
+
+            <ul class="link">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="department.html">Department</a></li>
+                <li><a href="admission.html">Admission</a></li>
+                <li><a href="contactus.html">Contact Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+            </ul>
+        </nav>
+
+      
+    </header>
+
+    <div class="main">
+<h4 >
+STUDENT ADMISSION FORM
+</h4>
+<div>
+<form action="#" >
+<h5>Basic Information</h5>
+<div class="nameInput">
+<Label for="firstName"><b> First Name*</b></Label>
+<input type="text" required name="firstName"
+
+id="firstName">
+
+<Label for="middleName"><b> Middle Name </b></Label>
+<input type="text" name="middleName" id="middleName">
+<Label for="lastName"><b>Last Name* </b> </Label>
+<input type="text" required name="lastName" id="lastName">
+</div>
+<div class="basicInfo">
+<Label class="basicLabel" for="rollno"><b>Roll No.* </b>
+
+</Label>
+
+<input type="text" required name="rollno" id="rollno">
+</div>
+<div class="basicInfo">
+<Label for="email" class="basicLabel"><b>Email ID* </b>
+
+</Label>
+
+<input type="email" required name="email" id="email">
+</div>
+
+<div class="basicInfo">
+<Label for="Phone" class="basicLabel"><b>Phone No.* </b>
+
+</Label>
+
+<input type="number" required name="Phone" id="Phone">
+</div>
+<div class="basicInfo">
+<Label for="UserId" class="basicLabel"><b>User ID* </b>
+
+</Label>
+
+<input type="text" required name="UserId" id="UserId">
+</div>
+<div class="basicInfo">
+<Label for="Password" class="basicLabel"><b>Enter
+
+Password* </b> </Label>
+
+<input type="password" required name="Password"
+
+id="Password">
+
+</div>
+<div class="basicInfo">
+<Label for="CnfPassword" class="basicLabel"><b>Re-Enter
+
+Password* </b> </Label>
+
+<input type="password" required name="CnfPassword"
+
+id="CnfPassword">
+</div>
+<div class="course">
+<div class="basicInfo">
+<Label for="Branch" class="basicLabel"><b>Branch* </b>
+
+</Label>
+
+<select name="branch" id="branch">
+<option value="CSE">CSE</option>
+<option value="EE">EE</option>
+<option value="Mechanical">Mechanical</option>
+</select>
+</div>
+<div class="basicInfo">
+<Label for="year" class="basicLabel"><b>Year of
+
+Studying </b> </Label>
+
+<select name="year" id="year">
+<option value="First">First</option>
+<option value="Second">Second</option>
+<option value="Third">Third</option>
+<option value="Fourth">Fourth</option>
+</select>
+</div>
+</div>
+<div class="basicInfo" style="width: 34%; margin-bottom: 5px;">
+<Label for="photo" class="basicLabel"><b>Upload Photo* </b>
+
+</Label>
+
+<input type="file" required name="photo" id="photo">
+</div>
+<h5>Personal Details</h5>
+<div class="personalDetails">
+<div class="fatherName">
+<Label for="FatherName"><b> Father Name*</b></Label>
+<input type="text" required name="FatherName"
+
+id="fatherName">
+
+<label for="fcontact"> <b>Contact No.*</b></label>
+<input type="number" name="fcontact" required
+
+id="fcontact">
+
+</div>
+<div class="motherName">
+<Label for="motherName"><b> Mother Name*</b></Label>
+<input type="text" required name="motherName"
+
+id="motherName">
+
+<label for="mcontact"> <b>Contact No.*</b></label>
+<input type="number" name="mcontact" required
+
+id="mcontact">
+
+</div>
+<div class="DOB_aadhaaar">
+<label for="date"> <b> Date of Birth*</b></label>
+<input type="date" name="date" id="date" required>
+<label for="aadhaar"><b> Aadhaar No.*</b></label>
+<input type="number" name="aadhaar" id="aadhaar"
+
+required>
+
+</div>
+</div>
+<h5>Address</h5>
+<div class="address">
+<div>
+<label for="address1"> <b>Address1*</b></label>
+<textarea name="address1" id="Address1" cols="30"
+
+rows="5"></textarea>
+</div>
+<div>
+<label for="address2"> <b>Address2*</b></label>
+<textarea name="address2" id="Address2" cols="30"
+
+rows="5"></textarea>
+</div>
+
+</div>
+<div class="buttons">
+<button type="submit">Register</button>
+<button type="reset">Reset</button>
+</div>
+</form>
+</div>
+</div>
+</body>
+</html>

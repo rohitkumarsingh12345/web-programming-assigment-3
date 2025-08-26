@@ -1,0 +1,53 @@
+.card-outer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.card {
+    display: inline-block;
+    text-align: center;
+    height: 25rem;
+    width: 20rem;
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin: 2rem;
+    padding: 0.5rem;
+}
+
+.card:hover{
+    transform: scale(1.01);
+    transition: all 0.3s ease-in-out;
+}
+
+.img{
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 1rem;
+    height:65%;
+    width: 100%;
+}
+
+button {
+    height: 2.5rem;
+    width: 6rem;
+    padding: 0.5rem;
+    border: 2px solid darkblue;
+    background-color: white;
+    border-radius: 0.1rem;
+    font-weight: 700;
+}
+
+button:hover {
+    background-color: darkblue;
+    color: white;
+    transition: all 0.3s ease-in-out;
+    transform: scale(1.01);
+}
+
+button>a:hover {
+    text-decoration:none;
+    color: white;
+}

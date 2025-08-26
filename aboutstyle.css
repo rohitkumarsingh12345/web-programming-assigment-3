@@ -1,0 +1,62 @@
+h1{
+    text-align: center;
+    margin-top:20px ;
+}
+
+.container{
+     display: flex;
+    /* justify-content:space-between; */
+    width: 70%;
+    margin: 5rem auto ;
+    flex-wrap: wrap;
+}
+.odd , .even{
+    width: 24%;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 8rem;
+    
+    border-radius: 15px;
+    color: white;
+    position: relative;
+    margin-bottom: 22px;
+    margin-right:2rem;
+}
+.odd{
+    background-color: #2b4675;
+}
+.even{
+    background: cadetblue;
+}
+.arrow{
+        position: absolute;
+    top: 6rem;
+    right: -2rem;
+    z-index: -1;
+}
+.arrow>img{
+    height: 50px;
+    width: 40px;
+}
+
+.container-content>h4{
+    font-size: 2rem;
+    margin-bottom: 13px;
+}
+
+.container-content>p{
+    font-size: 18px;
+}
+
+.row{
+    margin-top: 4rem;
+    font-size: 20px;
+}
+
+.visbullets{
+    margin-left: 2rem;
+    font-style: oblique;
+    color: rgb(89, 89, 89);
+}
